@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html> 
+    <head> 
+        <meta charset="utf-8"> 
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"> 
+        <link rel="stylesheet"  href="style.css"> 
+        <script src="script.js"></script>
+        <title> todo list app </title>
+    </head>
+    <body>  
+        <header> 
+            <h1> to do list app</h1>
+        </header>
+        <div id="app">
+        <!--login-->
+        <div id="loginPage">
+            <h2> Login</h2>
+            <input type="text" id="loginUsername" placeholder="Username" />
+            <button class="btn" onclick="login()">Login</button>  
+            <p> Belum punya akun? <a href="#" onclick="showPage('registerPage')">Daftar</a></p>
+        </div>
+        <!--register-->
+        <div id="registerPage"  class="hidden"> 
+            <h2> register</h2>
+            <input typ="text" id="registerUsernname" placeholder="username">
+            <button class="btn" onclick="register()">Register</button>
+            <p>sudah punya akun? <a href="#" onclick="showPage('loginPage')">Login </a></p>
+        </div>    
+        <!--dashoard-->
+        <div id="dashbboardPage"class="hidden"> 
+            <h2> Checklist </h2>
+            <input type="text"  id="newChecklist" placeholder="Nama">
+            <button class="btn" onclick="addChecklist()">Tambah </button>
+            
+            <div class="checklist" id="checklistContainer"> </div>
+        </div>
+        <!--checklist detail-->
+        <div id="detailPage" class="hidden"> 
+            <h2 id="checklistTitle"> </h2>
+            <input type="text" id="newItem" placeholder="tambah item">
+            <button class="btn" onclick="addItem()">Tambah item </button>
+            <ul id="itemList"> </ul>
+            <button class="btn" onclick="showPage('dashboardPage')">kembali </button> 
+        </div>
+        </div>
+
+    </body>
+</html>
